@@ -7,3 +7,6 @@
 </p>
 
 # Developers
+<a href="https://github.com/PLN-UPDL-Semarang/.github/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=PLN-UPDL-Semarang/.github" />
+</a>
